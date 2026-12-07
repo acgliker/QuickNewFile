@@ -17,7 +17,7 @@ Office 文件使用最小化的标准 OOXML 空白模板，Word / Excel / PowerP
 需要 macOS 13+ 和 Xcode 命令行工具（`xcode-select --install`），**不需要完整的 Xcode**。
 
 ```bash
-git clone <本仓库地址>
+git clone https://github.com/acgliker/QuickNewFile.git
 cd QuickNewFile
 ./rightclick/install-rightclick.sh
 ```
