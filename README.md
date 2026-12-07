@@ -10,7 +10,7 @@
 
 选择类型后会弹出命名框（默认名已选中，直接输入即可，不用写扩展名），回车即创建。重名或含非法字符会提示重新输入。
 
-Office 文件使用最小化的标准 OOXML 空白模板，Word / Excel / PowerPoint / Pages / Numbers / Keynote 均可打开。
+Office 文件使用最小化的标准 OOXML 空白模板（由脚本生成，不附带任何二进制文件）。
 
 ## 安装
 
